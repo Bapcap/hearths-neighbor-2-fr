@@ -1,0 +1,651 @@
+{
+    "$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/main/NewHorizons/Schemas/translation_schema.json",
+    "DialogueDictionary": {
+        // MEMORY CUBES ----------------------------
+        "$HN2MemoryCubeName": "Cube Mémoire",
+
+        // Entrance dialogue
+        "$HN2Entrance1": "RACE CIBLE : \"Hearthian\"\nLANGUE TROUVÉE DANS LA BASE DE DONNÉES\nCONFIGURATION DES PIERRES MÉMOIRE À BORD...TERMINÉE",
+        "$HN2Entrance2": "Bienvenue, [HEARTHIAN] ! Que vous soyez venu chercher une nouvelle vie ou simplement par curiosité, le Magister vous souhaite la bienvenue dans notre humble communauté !",
+        "$HN2Entrance3": "ERREUR : TENTATIVE DE CONTACTER LE MAGISTER ÉCHOUÉE (NULL REFERENCE EXCEPTION : CHAMP \"MAGISTER\" NON INITIALISÉ), BASCULEMENT MANUEL DEMANDÉ.",
+        "$HN2Entrance4": "Veuillez entrer et demander à quelqu'un d'être dirigé vers le Magister, ils seront heureux de vous aider.",
+
+        // Entrance Warning
+        "$HN2Warning1": "ATTENTION : Écoutille non sécurisée ! Mode d'écoutille réglé sur MANUEL.\nRaison : \"Permettre à d'autres de suivre\"",
+        "$HN2Warning2": "L'oxygène restant fuit ! Recommandation : sécurisez l'écoutille immédiatement. Commandes dans la chambre du Magister.",
+
+        // Grand Chamber
+        "$HN2Chamber1": "VULTOS : The Device est presque prêt, Magister.",
+        "$HN2Chamber2": "MAGISTER : Bien, bien. Un projet qui a pris des millions d'années arrivera enfin à sa conclusion.",
+        "$HN2Chamber3": "QUARTZ : Quand ce geyser m'a lancé dans la stratosphère, je n'aurais jamais pensé que ce serait le début de quelque chose d'aussi...grand.",
+        "$HN2Chamber4": "LILY : Je ne pense pas que l'un d'entre nous ait anticipé que le message du Magister changerait nos vies à ce point.",
+        "$HN2Chamber5": "ROJA : C'est certainement un sentiment étrange. Je n'ai jamais douté des capacités du Magister, mais c'est bizarre de savoir que tout cela va bientôt être fini.",
+        "$HN2Chamber6": "VESPA : Partir vers de nouveaux mondes, de nouvelles univers, je dois admettre que je suis un peu nerveuse à cette idée.",
+        "$HN2Chamber7": "ACQUARIUS : Aye, c'est compréhensible, mon pote. L'inconnu est...effrayant. Mais explorer l'inconnu, c'est ce pour quoi tu es doué. Tu t'en sortiras très bien.",
+        "$HN2Chamber8": "MAGISTER : The Device passe l'inspection. Vultos, allume-le. Une fois prêt... suis-moi sur la plateforme.",
+
+        // Grand Chamber Sealed Door
+        "$HN2SealedDoor": "INTERDICTION D'ENTRÉE !\nCette salle a été scellée en raison des horreurs qu'elle renferme.\nN'essayez pas d'entrer sans l'autorisation expresse du Magister.",
+
+        // Device
+        "$HN2DeviceHearthian": "Faire griller des chamallows, pour que l'amitié autour d'un feu de camp ne s'éteigne jamais.",
+
+        // Engine room
+        "$HN2EngineEntrance1": "MAGISTER : Acquarius, ça va ?",
+        "$HN2EngineEntrance2": "ACQUARIUS : Ouais, ça va, j'ai déjà pris bien pires chocs. J'aurais dû couper le disjoncteur d'abord, mais je n'ai pas réussi à le trouver.",
+        "$HN2EngineEntrance3": "MAGISTER : Oh, il n'y a pas de disjoncteur. Ici. Voilà, le courant devrait être coupé.",
+        "$HN2EngineEntrance4": "MAGISTER : S'il te plaît, n'hésite pas à me demander d'éteindre le courant pour toi. Ça ne me dérange pas.",
+        "$HN2EngineEntrance5": "ACQUARIUS : Merci, chef, mais j'étais surtout inquiet de déranger les autres.",
+        "$HN2EngineEntrance6": "ROJA : ACQUARIUS, AS-TU CASSE L'ÉCLAIRAGE ? C'est déjà assez difficile pour moi de peindre normalement !",
+        "$HN2EngineEntrance7": "ACQUARIUS : ...preuve à l'appui.",
+
+        "$HN2EngineBattery1": "ACQUARIUS : ...et c'est la dernière batterie chargée, y compris les rechanges.",
+        "$HN2EngineBattery2": "LILY : À quoi servent les rechanges ?",
+        "$HN2EngineBattery3": "ACQUARIUS : Le Boss veut que j'en mette quelques-unes dans ma chambre au cas où quelqu'un d'autre voudrait nous suivre.",
+        "$HN2EngineBattery4": "LILY : En fait, je me demandais : après être entrés dans The Device avec nos batteries en main, nous ne pourrons pas revenir. Qui éteindra The Device ?",
+        "$HN2EngineBattery5": "ACQUARIUS : Oh, il ne sera pas éteint. C'est un peu trop compliqué de le rallumer, donc ceux qui veulent suivre doivent juste lire les memory cubes et entrer dans The Device avec une des batteries de rechange.",
+        "$HN2EngineBattery6": "LILY : Mais cela ne videra-t-il pas toute l'énergie ? The Device ne fonctionnera certainement pas sans énergie.",
+        "$HN2EngineBattery7": "ACQUARIUS : Ne t'inquiète pas, le Boss dit que la réserve d'énergie devrait durer jusqu'à ce que le soleil devienne une supernova.",
+        "$HN2EngineBattery8": "LILY : Et cette salle ? Toute cette consommation va mettre beaucoup de stress sur le vaisseau. Comment saurons-nous s'il tiendra jusque-là ?",
+        "$HN2EngineBattery9": "ACQUARIUS : ...",
+        "$HN2EngineBattery10": "ACQUARIUS : Je suis sûr que ce sera <![CDATA[<i>trèèèès bien</i>]]>.",
+
+        // Library
+        "$HN2LibraryIntro1": "Bienvenue dans mes Grands Archives. Au fil des millénaires où j'ai exploré le cosmos, j'ai amassé les connaissances de nombreuses civilisations et tout consigné ici dans cette bibliothèque.",
+        "$HN2LibraryIntro2": "Sauf si vous mesurez aussi six mètres, veuillez ne pas tenter de retirer des livres des grandes étagères. Pour les livres que vous pouvez manipuler en toute sécurité, demandez à Vultos de vous aider à obtenir une copie traduite dans votre langue.",
+
+        "$HN2LibraryArt1": "VESPA : Roja, comment fais-tu ?",
+        "$HN2LibraryArt2": "ROJA : Oh, beaucoup de pratique, oui.",
+        "$HN2LibraryArt3": "VESPA : Eh bien, toute la pratique du monde n'aidera pas avec ton...",
+        "$HN2LibraryArt4": "ROJA : Daltonisme ? C'est vrai, n'apercevoir le monde qu'en diverses nuances de rouge rend la peinture difficile, mais cela aide pour l'art plus abstrait comme ceci. Les détails deviennent moins importants.",
+        "$HN2LibraryArt5": "VESPA : C'est vrai, j'ai remarqué que tu ne peins pas vraiment de paysages comme c'est courant chez les miens.",
+        "$HN2LibraryArt6": "ROJA : Ah, oui, j'adorerais voir certains arts de ta culture ! Je me demande quels genres de secrets tu y cacherais.",
+        "$HN2LibraryArt7": "VESPA : Eh bien, ce n'est pas rare de cacher des secrets derrière des peintures, mais cela ne m'a jamais intéressée personnellement. Aimes-tu cacher des secrets dans tes peintures ?",
+        "$HN2LibraryArt8": "ROJA : ...eh bien, ça reste un secret, n'est-ce pas ?",
+
+        "$HN2LibraryRR1": "AVIS : L'accès à la Salle de Lecture est restreint pendant que des livres en retard sont recherchés. Veuillez apporter les livres à cette table et ils seront retournés rapidement.",
+        "$HN2LibraryRR2": "Lors du dernier scan (il y a 2 heures), trois livres sont manquants :",
+        "$HN2LibraryRR3": "SECRET LEGENDS : A Hero's Guide to Deciphering the Undecipherable, par Skip. Détecté dans : Dortoir, chambre de Vultos.",
+        "$HN2LibraryRR4": "THE COORDINATES CRASH, par Ixrecius. Détecté dans : Salle du Campfire",
+        "$HN2LibraryRR5": "THE ASTEROID ARCADE, par Sir Zen Quobois XLII. Détecté : Bibliothèque, au-dessus de l'espace de lecture prévu. ATTENTION : Il n'y a pas d'architecture menant à l'emplacement estimé, faites preuve de prudence si vous comptez l'explorer.",
+
+        "$HN2LibrarySecret1": "MAGISTER : Vultos, cela me réjouit que tu sois aussi intéressé par les secrets de l'univers que moi.",
+        "$HN2LibrarySecret2": "VULTOS : Hein ? Oh, oui, bien sûr.",
+        "$HN2LibrarySecret3": "MAGISTER : Vultos, ça va ? Tu sais que tu peux toujours me parler.",
+        "$HN2LibrarySecret4": "VULTOS : Oh, euh, d'accord, merci.",
+        "$HN2LibrarySecret5": "MAGISTER : Vultos, te blâmes-tu encore ?",
+        "$HN2LibrarySecret6": "VULTOS : Écoute, je te l'ai déjà dit, je ne suis pas... je ne suis pas prêt à en parler.",
+        "$HN2LibrarySecret7": "MAGISTER : Puis-je demander quand tu le seras ?",
+        "$HN2LibrarySecret8": "VULTOS : Concentrons-nous sur The Device. J'ai rédigé un schéma, mais je crois avoir un problème. The Device aura des difficultés à affecter quelqu'un protégé contre le vide spatial.",
+        "$HN2LibrarySecret9": "MAGISTER : Oh, Vultos, je suppose que je n'ai pas été clair. Même s'il nous emporte ailleurs, nous serons dans un état où une telle protection ne sera pas nécessaire. Aucun vêtement ne sera requis, bien que, si je lis bien, une fine couche de vêtements devrait encore convenir.",
+        "$HN2LibrarySecret10": "VULTOS : Hmm, oui, bien sûr. Je veillerai à configurer The Device pour qu'il ne tente pas de se déclencher si vous portez trop d'effets.",
+
+        "$HN2LibraryLamp1": "ROJA : Lampe. Lampe. Lampe. Lampe. Lampe.",
+        "$HN2LibraryLamp2": "VULTOS : AH ! Roja ! C'était censé être mon endroit secret !",
+        "$HN2LibraryLamp3": "VULTOS : ...es-tu...hypnotisée ?",
+        "$HN2LibraryLamp4": "VULTOS : ...les mites sont <![CDATA[<i>étranges</i>]]>.",
+
+        "$HN2LibraryMagi1": "QUARTZ : Excusez-moi si c'est un peu déplacé, mais, euh, est-ce que l'un d'entre vous sait à quoi ressemble le Magister ?",
+        "$HN2LibraryMagi2": "ACQUARIUS : Je me le demande souvent aussi. Le Boss ne quitte jamais sa chambre sans son masque et sa robe, sauf s'il est déguisé.",
+        "$HN2LibraryMagi3": "VULTOS : J'ai toujours supposé que c'était une sorte d'horreur cosmique, pour être honnête.",
+        "$HN2LibraryMagi4": "LILY : Hypothèse : ce que nous voyons n'est peut-être même pas sa vraie forme, il l'a prise parce que c'est quelque chose que nous pouvons comprendre.",
+        "$HN2LibraryMagi5": "VESPA : Peut-être qu'il pense que nous trouverions son apparence effrayante.",
+        "$HN2LibraryMagi6": "ROJA : Oui, je l'ai vue...tu ne veux pas...je ne m'en suis toujours pas remise.",
+        "$HN2LibraryMagi7": "VESPA : Tu as vu sa vraie nature, ma chère ? Oh non, viens ici, nous ne voulions pas te stresser.",
+        "$HN2LibraryMagi8": "VULTOS : ...finalement, une horreur cosmique, je suppose.",
+
+        "$HN2LibraryXen1": "...Lors de mes voyages, je suis allé voir un bibliothécaire au-dessus d'un grand atoll, nous avons fait un grand concours de culture générale, et il a été impressionné par mes connaissances. \"Comment sais-tu ce qu'est un hibou, ou un élan ? Tu viens d'un pays étranger !\" Je lui ai dit mon statut de Magister, et j'ai commencé à lui raconter les connaissances que j'ai acquises à travers le cosmos, une faune et une flore que vous n'avez jamais vues...",
+        "$HN2LibraryXen2": "...Le Requin Ditzian est un prédateur aquatique qui vit dans les eaux de la massive planète océanique Subroara. Il a provoqué l'extinction de plusieurs espèces d'oiseaux...",
+        "$HN2LibraryXen3": "...Les Boarnods à dos rouge, ou Elans Rubis, sont une espèce agressive à bois vivant dans le système Koriander. Ils aiment chasser les Hunter Owls de la planète...",
+        "$HN2LibraryXen4": "...La Carotte Kipkip est un aliment courant parmi les petits habitants de la planète. Elle est souvent servie avec des gousses de la plante Etherbud. Malgré son nom, elle a plus le goût de la Patate Applaudissante trouvée dans le système Caveson...",
+        "$HN2LibraryXen5": "...Le Bukrad à dos vert est la plus grande espèce de bukrad connue, avec un corps long doté de cinquante paires de pattes. Il est si grand qu'on rapporte qu'il chasse des Nomai, bien que sa proie principale soit le Mustached Star-Jackal, réputé pour se cacher des autres prédateurs en devenant invisible...",
+        "$HN2LibraryXen6": "[Le cube continue avec des faits qui vous sembleraient fascinants, mais vous avez des choses plus importantes à gérer. En vous éloignant, il recommence à boucler.]",
+
+        // Camp Room
+        "$HN2Camp1": "VULTOS : Eh bien, il semble que les feux de camp soient une constante de l'univers.",
+        "$HN2Camp2": "QUARTZ : Tu es sûr que je peux en allumer un ici ?",
+        "$HN2Camp3": "VESPA : Ne t'inquiète pas, j'ai installé des filtres pour la fumée. Les feux à l'intérieur sont courants chez les miens.",
+        "$HN2Camp4": "ACQUARIUS : D'acc, laisse-moi voir ces \"marshmallows\" dont tu parles tant.",
+        "$HN2Camp5": "QUARTZ : Bien sûr ! Ici, tu peux en manger un cru...oui, je sais, leur texture gluante est le meilleur du cosmos. Mais regarde, tu le mets sur un bâton, tu le rôtis au feu pendant une minute, et...\nc'est encore mieux, un marshmallow rôti !",
+        "$HN2Camp6": "ROJA : Mmm, délicieux !",
+        "$HN2Camp7": "MAGISTER : Oui, en effet, la saveur est...particulière. Mais je crois qu'elle est incomplète...",
+        "$HN2Camp8": "QUARTZ : Quoi ? Osez-vous insulter le Magnum Opus Hearthian ?",
+        "$HN2Camp9": "MAGISTER : Oh, je n'y songerais pas. Il a déjà une saveur remarquable, même seul. Mais, peut-être qu'à plusieurs ici, la saveur peut être rehaussée. Lily, as-tu des ces crackers au miel ?",
+        "$HN2Camp10": "LILY : Bien sûr, Magister ! J'en ai un paquet sur moi.",
+        "$HN2Camp11": "MAGISTER : Merveilleux ! Et Acquarius, as-tu du chocolat ?",
+        "$HN2Camp12": "ACQUARIUS : Salé ou non salé ? J'ai les deux.",
+        "$HN2Camp13": "MAGISTER : J'aimerais d'abord essayer le non salé. Casse un carré, mets-le sur un cracker, ajoute un marshmallow parfaitement rôti pour le faire fondre, puis...recouvre d'un autre cracker. En bouche...c'est délicieux !",
+        "$HN2Camp14": "ACQUARIUS : Tiens, laisse-moi goûter, MMMMMM !",
+        "$HN2Camp15": "QUARTZ : Huh, j'avais des doutes, mais tu avais raison, c'est vraiment bon !",
+
+        // Foxle Dorm
+        "$HN2FoxleCube1": "VULTOS : Voici ma chambre. Ce n'est pas grand-chose, mais les miens aiment le minimalisme.",
+        "$HN2FoxleCube2": "QUARTZ : Ah, c'est plutôt sympa. Tu sais, nous n'avons pas besoin de grand-chose non plus. Juste quelques planches, reliées avec de la sève et du ruban adhésif.",
+        "$HN2FoxleCube3": "VULTOS : Cela doit être agréable, une vie si simple. Dormir sous les étoiles, manger des marshmallows, et prendre chaque jour comme il vient sans souci.",
+        "$HN2FoxleCube4": "QUARTZ : Oui, mais je dois avouer que j'attends quelque chose de tout nouveau, même si c'est beaucoup plus complexe.",
+        "$HN2FoxleCube5": "QUARTZ : Au fait, quelle est ton histoire, Vultos ? Tu es là depuis le plus longtemps, non ?",
+        "$HN2FoxleCube6": "VULTOS : Eh bien, pas tout à fait : le Magister était là avant. Personne ne connaît vraiment son histoire. Mais il m'a trouvé et m'a sauvé. Ma capsule de sauvetage a atterri sur une planète inhabitée, et je n'avais pas les compétences pour survivre. Je serais mort si il ne m'avait pas trouvé et embarqué.",
+        "$HN2FoxleCube7": "QUARTZ : Et c'est alors qu'il t'a présenté l'idée de The Device, non ? J'avoue que je trouve encore l'idée un peu étrange.",
+        "$HN2FoxleCube8": "VULTOS : Il est compréhensible de douter de notre objectif ici. Mais c'est pour le bien de tous. Nous devons nous assurer que cet univers ne meure pas vraiment.",
+
+        // Foxle Dorm Secret
+        "$HN2FoxleSecret1": "VULTOS : Ça fait vraiment 200 ans depuis ce jour, hein. 200 ans depuis... que j'ai fui comme un lâche.",
+        "$HN2FoxleSecret2": "VULTOS : Le Magister et Vespa essaient toujours de me consoler, et je sais qu'ils ont raison. Si j'étais resté, je serais juste mort avec les autres.",
+        "$HN2FoxleSecret3": "VULTOS : Pourtant, ça n'enlève rien à la douleur. L'idée que... je ne méritais pas d'être sauvé. J'aurais dû mourir sur cette planète verte, tomber dans un geyser et me noyer.",
+        "$HN2FoxleSecret4": "VULTOS : J'espère que...",
+        "$HN2FoxleSecret5": "VULTOS : Je devrais retourner travailler sur mes schémas.",
+
+        // Owlk Dorm
+        "$HN2OwlkCube1": "VESPA : Et voilà quatre victoires d'affilée. Meilleur des cinq sur neuf ?",
+        "$HN2OwlkCube2": "VULTOS : Ha, pari tenu ! Je gagnerai un jour !",
+        "$HN2OwlkCube3": "ACQUARIUS : Je pense que tu devrais peut-être abandonner, tu n'as pas gagné une partie depuis près de deux cents ans !",
+        "$HN2OwlkCube4": "VESPA : Les abandonneurs ne prospèrent jamais, Acquarius.",
+        "$HN2OwlkCube5": "ACQUARIUS : Là d'où je viens, on considère sage de savoir s'arrêter. Je me serais électrocuté depuis longtemps si j'avais continué à me heurter aux mêmes problèmes. Vul, et si tu prenais une pause ? Je sais que tu veux gagner, mais la patience est une vertu.",
+
+        // Owlk Dorm Upper
+        "$HN2OwlkCube2-1": "VESPA : Ça va ? Je n'ai jamais utilisé une Vision Torch sur une autre race...",
+        "$HN2OwlkCube2-2": "MAGISTER : Non, je... je vais bien. Cette technologie est assez unique. La projection est une fonction clé dont The Device a besoin.",
+        "$HN2OwlkCube2-3": "VESPA : Voulez-vous essayer ? Tenez, vous devriez pouvoir utiliser la Torch...",
+        "$HN2OwlkCube2-4": "MAGISTER : Non, merci, j'ai déjà recueilli toutes les données dont j'avais besoin.",
+        "$HN2OwlkCube2-5": "VESPA : ...d'accord.",
+        "$HN2OWLKCube2-6": "VESPA : Que se passe-t-il dans ce cerveau ? Qui <![CDATA[<i>êtes</i>-vous] ]> ?",
+
+        // Nomai Dorm
+        "$HN2NomaiCube1": "QUARTZ : Wow, j'ai déjà vu des choses Nomai, mais jamais si...propres et nettes.",
+        "$HN2NomaiCube2": "LILY : Tu as déjà rencontré des Nomai ?",
+        "$HN2NomaiCube3": "QUARTZ : J'aimerais bien, mais tous les Nomai que mon peuple a trouvés sont morts depuis longtemps. Il y a beaucoup de ruines, mais nous n'avons aucune idée de ce qui leur est arrivé. Leurs bâtiments sont tous abandonnés.",
+        "$HN2NomaiCube4": "LILY : ...oh.",
+        "$HN2NomaiCube5": "QUARTZ : Oh, désolé, je n'y avais pas pensé. Je veux dire, je suis sûr qu'il y a encore des Nomai quelque part...",
+        "$HN2NomaiCube6": "LILY : Oh non, ne soyons pas pessimiste ! Allez, tu as encore tant d'autres à rencontrer ! Et nous devons encore déterminer quelle technologie tu peux apporter à The Device.",
+        "$HN2NomaiCube7": "QUARTZ : Oui, bien sûr !",
+
+        // Redeye Dorm
+        "$HN2RedeyeCube1": "ROJA : *chant apaisant*",
+        "$HN2RedeyeCube2": "VULTOS : Quel beau jardin tu as ici. Tu dois avoir beaucoup d'expérience avec les plantes ?",
+        "$HN2RedeyeCube3": "ROJA : Oh ! Je ne t'avais pas vu là ! Oui, je suis une jardinière experte. C'était mon passe-temps principal chez moi, et une profession très utile.",
+        "$HN2RedeyeCube4": "VULTOS : Oh, vraiment, pourquoi donc ?",
+        "$HN2RedeyeCube5": "ROJA : Eh bien, tu vois, ma race a une vision des couleurs très limitée. Beaucoup de couleurs que tu distingues nous paraissent identiques. Comme nous sommes herbivores, pouvoir déterminer si une plante est comestible malgré notre vision limitée est une compétence inestimable.",
+        "$HN2RedeyeCube6": "VULTOS : Je comprends. Je suis heureux que tu aies un passe-temps qui te plaise autant, et que tu puisses tant aider les tiens.",
+        "$HN2RedeyeCube7": "ROJA : Merci pour ces gentils mots !",
+        "$HN2RedeyeCube8": "VULTOS : Égayer la journée des autres, c'est ma vocation.",
+
+        // Hearthian Dorm
+        "$HN2HearthCube1": "ROJA : Es-tu sûr que c'est prudent de laisser une boîte de liquide inflammable dans une chambre faite de bois ?",
+        "$HN2HearthCube2": "QUARTZ : Hein ? Pourquoi ce ne le serait pas ? Je ferai attention.",
+        "$HN2HearthCube3": "ROJA : Oui, tout comme tu as été prudent de ne pas tomber dans ce geyser.",
+        "$HN2HearthCube4": "QUARTZ : Eh bien, tout s'est bien terminé, non ? Sinon, je ne vous aurais jamais rencontrés !",
+        "$HN2HearthCube5": "ROJA : C'est vrai... Promets-moi simplement de ne pas provoquer un incendie. Je détesterais qu'il t'arrive quelque chose, ou que mes plantes voisines soient endommagées.",
+        "$HN2HearthCube6": "QUARTZ : Bien sûr ! Je ferai de mon mieux pour que tout reste responsable.",
+        "$HN2HearthCube7": "ROJA : Merci. Au fait, pourquoi en as-tu même ?",
+        "$HN2HearthCube8": "QUARTZ : C'est un mélange spécial de sève d'arbre inflammable. Si je peux apporter quelque chose à The Device, ce sera le carburant spécial Hearthian.",
+
+        // Magister Dorm Entrance
+        "$HN2MagiDoor1": "Le Magister n'est pas présent pour l'instant. L'entrée de ses quartiers est actuellement refusée. Revenez plus tard, le Magister reviendra dans : 999 999 ANS.",
+
+        // Magister Dorm Cubes
+        "$HN2MagiKirmby1": "J'ai trouvé cette figurine dans une boutique de souvenirs d'un pays oublié. Il y avait plusieurs versions de ce personnage dans différentes configurations, et presque toutes étaient...adorables.",
+        "$HN2MagiKirmby2": "Mais celle-ci, celle-ci...quelque chose à son sujet me remplit d'une colère et d'une malveillance. Comme si...la seule chose que je désire en la regardant est de la BANNIR de l'existence.",
+        "$HN2MagiKirmby3": "Peut-être n'était-ce pas sage d'acquérir quelque chose qui m'affecte si négativement, mais je suis tellement...intrigué.",
+
+        "$HN2MagiStart1": "Je me suis réveillé dans ce vaisseau mystérieux... Je ne sais pas qui je suis... ce que je suis... ni pourquoi je suis ici.",
+        "$HN2MagiStart2": "Ce que je sais : ce vaisseau est mien, il répond à mes désirs, et j'ai une multitude de ces étranges cubes qui semblent enregistrer des souvenirs et les reproduire à volonté...",
+        "$HN2MagiStart3": "Et...je ne pense pas souffrir d'amnésie. J'ai été...créé ici. Ce vaisseau, créé pour moi. Mais par qui ?",
+        "$HN2MagiStart4": "Il y a tout un univers à explorer... La réponse doit se trouver quelque part là-dehors.",
+
+        "$HN2MagiEye1": "Aujourd'hui, j'ai trouvé quelque chose...qui secoue l'univers. Un vortex, une puissance plus vieille que l'univers, et j'en ressens une certaine...affinité.",
+        "$HN2MagiEye2": "Je lui ai parlé, et il n'avait pas de réponses pour moi. Il m'a simplement dit son but : tout terminer, afin que tout puisse renaître. Malgré le ton que certains pourraient trouver sinistre, il n'a aucune malveillance. Comme...un décomposeur, il joue un rôle crucial dans le recyclage de la mort, pour que plus de vie puisse surgir.",
+        "$HN2MagiEye3": "Mais faut-il que tout finisse ? Certes, cet univers a une durée de vie limitée, mais et si nous n'étions pas liés à cet univers ?",
+        "$HN2MagiEye4": "L'idée que tout doit finir...voilà le Mensonge de l'Univers... Il doit exister un moyen de préserver la vie de cet univers au-delà de cela.",
+
+        "$HN2MagiFox1": "Lors de mon centenaire au vortex pour vérifier de nouveaux développements, j'ai reçu un signal de détresse d'une planète voisine. Une jeune créature y était échouée dans sa capsule de sauvetage, et faute de compétences de survie, elle serait sûrement morte de faim, ou pire.",
+        "$HN2MagiFox2": "Je l'ai bien sûr secouru, mais quand je lui ai demandé où était son foyer pour pouvoir le ramener, il a dit n'en avoir aucun. Les siens s'étaient entretués dans une guerre, et il était le seul survivant de son espèce. Sa planète n'était plus habitable. À cet instant, il s'est effondré en pleurs.",
+        "$HN2MagiFox3": "Lorsqu'il s'est remis, je lui ai offert le gîte en échange de son aide. J'avais un plan pour contrer le Mensonge, et pour cela je devais construire un Device. Cependant, ce Device reposait sur des connexions, sur la communauté, et pour qu'il fonctionne, il me faudrait la collaboration de beaucoup d'autres.",
+        "$HN2MagiFox4": "Sans hésiter, il accepta. Je lui créai une chambre, et nous échangeâmes davantage d'informations. Il s'appelle Vultos. Et mon nom est...mon nom...je...je lui ai dit que j'étais le Magister.",
+
+        "$HN2MagiLife1": "J'ai rencontré un problème majeur. Je suis immortel, et bien que l'idée d'une durée de vie limitée me soit connue, je n'avais pas réalisé à quel point une vie est courte.",
+        "$HN2MagiLife2": "Vultos vieillit assez rapidement, et bien qu'il ait été une aide inestimable à la création de The Device, il ne vivra pas assez longtemps pour le voir se déclencher.",
+        "$HN2MagiLife3": "Heureusement, j'ai une solution. Un Cristal d'Immortalité, installé comme partie du Device, empêchant complètement le vieillissement. Il ne fonctionnera pas pour notre objectif ultime, mais il devrait permettre à quiconque sur ce vaisseau de survivre assez longtemps pour voir le jour venu.",
+
+        "$HN2MagiOwlk1": "Je suis passé près d'une lune habitée, et déguisé j'ai visité la population à la recherche de quelqu'un prêt à travailler sur The Device. Les êtres là-bas sont ressemblants à des oiseaux, avec des bois.",
+        "$HN2MagiOwlk2": "On m'a recommandé la maison d'une d'entre elles, une jeune inventrice, Vespa. Elle avait créé un télescope alimenté par la flamme, capable de détecter les signaux spatiaux.",
+        "$HN2MagiOwlk3": "Il a fallu un certain temps pour la convaincre, car elle était compréhensiblement effrayée par l'idée, mais lorsque je me suis retourné pour partir, elle a changé d'avis. Il semblait que sa peur de l'inconnu ait été supplantée par son désir de voir le cosmos qu'elle étudiait depuis toujours.",
+        "$HN2MagiOwlk4": "À bord, nous avons parlé d'elle et de sa race. Le nom de leur peuple se traduit approximativement par \"Habitants\", mais Vultos, effrayé lors de son arrivée, voulait l'appeler \"Oiseau Fantôme\". Elle n'aime pas vraiment ce surnom. Considérant qu'elle semble partager des traits d'hiboux et d'élans, j'ai présenté l'idée O-[ENREGISTREMENT SUIVANT CORROMPU]",
+
+        "$HN2MagiPiscen1": "Aujourd'hui, nous nous sommes écrasés sur une planète océanique. Il y a eu un dysfonctionnement des moteurs, et le vaisseau n'a pas pu contrer la gravité massive lors de l'atterrissage.",
+        "$HN2MagiPiscen2": "Heureusement, cette planète est habitée par une race amicale de requins semi-aquatiques à quatre bras, et l'un d'eux a eu la gentillesse de monter à bord pour tenter de réparer les moteurs.",
+        "$HN2MagiPiscen3": "C'est un ingénieur électricien nommé Acquarius, et il est plutôt sympathique malgré l'intimidation que lui trouve le pauvre Vultos. Il est même plus grand que Vespa, bien que, bien sûr, loin de ma taille véritable.",
+        "$HN2MagiPiscen4": "Il était absolument fasciné par tout l'équipement de notre vaisseau, et il a même demandé à rejoindre notre équipage. Eh bien, bienvenue à bord !",
+
+        "$HN2MagiNomai1": "Aujourd'hui, je suis tombé sur une autre capsule de sauvetage, d'origine Nomaienne. Malgré la grande capacité, il n'y avait qu'un seul occupant à bord, nommé Lily.",
+        "$HN2MagiNomai2": "Comme Vespa, elle était inventrice, et elle avait créé un Dispositif Anti-Distorsion du Noyau de Saut. Ce composant, destiné à être équipé sur leurs vaisseaux, "ping" essentiellement la zone où un vaisseau tente de se téléporter et vérifie l'espace distordu. Si un tel espace était trouvé, il modifierait légèrement les coordonnées pour prévenir une catastrophe potentielle.",
+        "$HN2MagiNomai3": "Elle prévoyait de présenter cela lors d'un festival, mais sa clan s'est moqué de l'idée. L'espace distordu était un concept non prouvé, et le composant était assez coûteux à fabriquer. Dans une crise de colère, elle a utilisé une capsule de sauvetage pour s'éloigner le plus possible de son clan.",
+        "$HN2MagiNomai4": "Moi, cependant, j'étais très intéressé par sa technologie et ses théories, et je l'ai accueillie à bord.",
+
+        "$HN2MagiRedeye1": "Roja : botaniste et peintre. Pourquoi l'ai-je laissée monter à bord ?",
+        "$HN2MagiRedeye2": "Ne vous méprenez pas, je suis heureux d'avoir un nouveau membre dans l'équipage, mais elle est si...espiègle. Je crains qu'un jour elle aille fouiner dans des parties du vaisseau où elle ne devrait pas aller.",
+        "$HN2MagiRedeye3": "Soupir... Je suis sûr qu'elle se calmera avec le temps.",
+
+        "$HN2MagiHearthian1": "Notre échéance approche. The Device est presque achevé, mais il nous manque encore un composant. Je suis allé visiter le vortex de nouveau, et sur une planète voisine, j'ai aperçu un Hearthian local qui s'était accidentellement propulsé dans l'espace via un geyser.",
+        "$HN2MagiHearthian2": "Ils n'ont même pas encore découvert le vol spatial, mais...j'ai besoin d'aide. Peut-être que celui-ci, nommé Quartz, fournira le dernier composant dont nous avons besoin.",
+
+        "$HN2JamSystem": "DÉSIGNATION SYSTÈME : X3NJ-AM3\nEMPLACEMENT ACTUEL !\nPOPULATION : Inconnue\nAnalyse du système immédiat rencontrant des interférences\nOrigine des interférences : La simple quantité de communautés qui ont autrefois habité ce système\nCes interférences offrent également un environnement idéal pour le déclenchement de The Device ! Barrières interdimensionnelles sollicitées !",
+        "$HN2OWSystem": "DÉSIGNATION SYSTÈME : Outer Wilds\nPOPULATION : 22,16\nFoyer des Hearthians\nAVERTISSEMENT (Ignoré) : SIGNAL DU VORTEX NON DÉTECTÉ",
+        "$HN2OwlkSystem": "DÉSIGNATION SYSTÈME : J0NC-RB3\nPOPULATION : Aucune\nAvait précédemment une civilisation florissante sur une lune, désormais devenue un désert stérile.",
+        "$HN2HNSystem": "DÉSIGNATION SYSTÈME : Hearth's Neighbor\nPOPULATION : Aucune\nQuantités extrêmes de matière mortelle et d'espace déformé détectées.",
+
+        "$HN2HatchControls": "COMMANDES D'ÉCOUTILLE ACTIVÉES !\nVeuillez rester à l'écart de la baie d'amarrage pendant le mouvement de l'écoutille.",
+
+        // HN0 cubes
+        "$HN2MagiNewCube1": "En fouillant le stockage, j'ai découvert ce cube mystérieux. Il me rappelle un peu les memory cubes, mais semble bien plus avancé. Pourrait-il s'agir d'une version mise à jour ? Mais alors pourquoi n'y en a-t-il qu'un à bord ?",
+        "$HN2MagiNewCube2": "Malheureusement, il ne semble pas réagir à quoi que ce soit. Je suspecte qu'il contient un message, mais il refuse que je l'écoute. Peut-être ne suis-je pas le destinataire prévu.",
+        "$HN2MagiNewCube3": "J'ai tenté de bricoler, et il semble manquer une pièce centrale. Peut-être est-ce la raison pour laquelle il ne peut pas transmettre son message, mais d'après ce que je vois, la pièce ne paraît pas critique. Je doute qu'elle soit nécessaire pour que le message soit révélé.",
+        "$HN2MagiNewCube4": "Cela fait plusieurs millénaires que j'essaie de craquer ce cube. Le succès m'échappe toujours.",
+        "$HN2MagiNewCube5": "The Device est achevé, et je dois maintenant m'y aventurer. Je suis déçu que ce mystère reste non résolu, mais peut-être qu'un jour quelqu'un le trouvera et recevra son message.",
+        "$HN2MagiNewCube6": "À quiconque tente de le percer, la seule aide que je peux offrir est un poème que j'ai trouvé gravé à l'intérieur :",
+        "$HN2MagiNewCube7": "\"Clés cachées au-delà de la lumière visible, \nParmi des mondes étrangers en lutte, \nLe <color=orange>troisième concours</color> doit être présent, complet \nUn seul peut accomplir un tel exploit.",
+        "$HN2MagiNewCube8": "Je me demande à quel genre de concours cela se réfère. Des clés faites de lumière invisible sont assez faciles pour moi, puisque je vois toutes les formes de lumière, mais la plupart des organismes ont un spectre visible beaucoup plus limité. Ils auraient besoin d'un outil pour les voir.",
+
+        // Cube hints
+        "$HN2MagiSensor0": "Cet univers a moins de 30 minutes à vivre. Il est temps de libérer les clés.",
+        "$HN2MagiSensor1": "Au sommet d'une chaise proche, sous l'eau...",
+        "$HN2MagiSensor2": "Sur une plateforme en face du quai de Ping...",
+        "$HN2MagiSensor3": "En Biologie, rangée F...",
+        "$HN2MagiSensor4": "Derrière le vaisseau du descendant de Quartz...",
+        "$HN2MagiSensor5": "Au sommet de la plus haute fleur...",
+        "$HN2MagiSensor6": "Reposant sur le totem de la Logique...",
+        "$HN2MagiSensor7": "Dans le palais invisible, devant la trifecta de la fresque...",
+        "$HN2MagiSensor8": "À la base d'un laser mortel, au début de la montée en spirale la plus interne...",
+        "$HN2MagiSensor9": "Ornant la tête du Hearthian le plus cool du hub...",
+        "$HN2MagiSensor10": "Accompagnant un phare sous la glace des Phosphores...",
+        "$HN2MagiSensor11": "Au-dessus d'un cristal lumineux, sur le pod alpha...",
+        "$HN2MagiSensor12": "Caché sur un pont sous le reflet du troisième ancrage...",
+
+        // Cube message
+        "$HN2ZeroCube1": "Eh bien, je ne m'attendais pas à ce que tu essaies réellement de me retrouver. J'aurais pensé que quelques cycles de plus se seraient écoulés avant que tu ne remarques mon absence.",
+        // Chron is short for "Chronographer"
+        "$HN2ZeroCube2": "En supposant que ce <i>sois</i> toi, bien sûr, je ne peux imaginer quelqu'un d'autre qui soit allé au Nexus et puisse étirer le temps lui-même. J'espère que les corvées n'étaient pas trop pénibles, Chron, mais personne d'autre n'aurait pu collecter ces clés en 30 minutes.",
+        "$HN2ZeroCube3": "Comment vas-tu, vieux ami ? Les autres vont bien ? J'espère que Tinker ne m'en voudra pas d'avoir fouillé son cube. J'aimerais revoir vos visages, mais, <i>soupir...</i>",
+        "$HN2ZeroCube4": "Tu te demandes sûrement ce que j'ai fait, ce que mon <i>simulacre</i> fait ici. C'est ma tentative de liberté.",
+        "$HN2ZeroCube5": "Notre pénitence... ne sera jamais terminée. Nous avons été piégés par notre culpabilité. C'était une tentative pour... exploiter les règles.",
+        "$HN2ZeroCube6": "Je ne sais pas si ça a marché. Si tu écoutes ceci, il est trop tard pour moi, quel que soit le résultat. J'espère seulement que l'un ou l'autre aboutira à la paix pour moi.",
+        "$HN2ZeroCube7": "Peut-être... peut-être nous reverrons-nous un jour.",
+        "$HN2ZeroCube8": "La communauté me manque. Pas simplement sombrer dans notre situation, nous ignorants les uns les autres pour nourrir notre dépression. J'aspire aux jours où nous passions du temps ensemble, faisant de notre mieux pour arracher un sourire à l'autre.",
+        "$HN2ZeroCube9": "J'aimerais retrouver des jours comme quand nous avons trouvé ce cube de projection. Nous pensions que sa projection était bloquée, mais il nous a happés et nous avons dû collaborer pour sortir de son escape room.",
+        "$HN2ZeroCube10": "Je veux revenir à l'époque avant notre apathie. Avant que la culpabilité ne soit tout ce qui nous occupe. Avant Project Zero.",
+        "$HN2ZeroCube11": "Avant Gaia...",
+        "$HN2ZeroCube12": "<i>soupir...</i> Je n'ai pas le temps de me remémorer. Mes forces me manquent. Je dois me concentrer sur le lancement de mon expérience.",
+        "$HN2ZeroCube13": "Adieu, Chron. Dis aux autres qu'ils me manquent aussi. Je vous souhaite à tous de trouver la liberté à votre manière. Je ne peux imaginer que ma méthode fonctionnera pour vous, si elle fonctionne pour moi.",
+        "$HN2ZeroCube14": "Je me demande...le suivra-t-il ?",
+
+        // Memory Poem Cube
+        "$HN2Poem1": "<![CDATA[<color=#0013FF>Laver le regret, pour que le soleil brille plus fort demain.</color>]]>",
+        "$HN2Poem2": "<![CDATA[<color=#00FF9F>Surmonter la peur, pour que l'inconnu soit accueilli à bras ouverts.</color>]]>",
+        "$HN2Poem3": "<![CDATA[<color=#3490FF>Ériger de nouveaux monuments, pour que notre marque perdure.</color>]]>",
+        "$HN2Poem4": "<![CDATA[<color=#8451FF>Préserver le progrès, pour que la prochaine génération ne souffre pas de nos erreurs.</color>]]>",
+        "$HN2Poem5": "<![CDATA[<color=#FF7575>Maintenir la beauté, pour qu'une scène chérie soit à jamais rappelée.</color>]]>",
+        "$HN2Poem6": "<![CDATA[<color=#FF8B00>Rôtir des marshmallows, pour que l'amitié autour d'un feu de camp ne s'achève jamais.</color>]]>",
+        "$HN2Poem7": "Sauver la mémoire d'un univers, pour qu'il ne meure pas.",
+
+        // ENDING DIALOGUES
+        "$HN2MagisterName": "le Magister",
+
+        "$HN2EndMIntro1": "...",
+        "$HN2EndMIntro1A": "Qui es-tu ?",
+        "$HN2EndMIntro1B": "Où sommes-nous ?",
+        "$HN2EndMIntro2": "Bienvenue dans les Plans Extérieurs, jeune être, le vide au-delà des Wilds. Je suis le Magister, celui qui a tout mis en mouvement.",
+        "$HN2EndMIntro3": "Vous nous avez rejoints dans un état qui n'est pas tout à fait physique, dans un espace qui n'est pas vraiment de cet univers. Vous conservez encore une part de conscience physique, donc vous ne pouvez pas encore voir à quoi ressemble réellement cet endroit ; cependant, nous pouvons enfin communiquer.",
+
+        "$HN2EndMHub1": "Quelles questions voudrais-tu me poser ?",
+
+        "$HN2EndMHubA": "Pourquoi as-tu fait cela ?",
+        "$HN2EndMHubB": "Qu'as-tu trouvé ici ?", // unused
+        "$HN2EndMHubC": "Pourquoi y a-t-il autant de cubes ?", // unused
+        "$HN2EndMHubD": "Puis-je entrer dans cette pièce derrière la grande porte de la Grand Chamber ?",
+        "$HN2EndMHubE": "Que se passe-t-il maintenant ?",
+        "$HN2EndMHubQuit": "Au revoir.",
+
+        "$HN2EndMWhy1": "Je suis une entité vieille de millions, voire de milliards d'années. J'ai des pouvoirs et des connaissances qui dépassent votre compréhension. J'ai un vaisseau qui répond à chacun de mes caprices, modifiant même sa forme selon mes désirs. Mais pourquoi ?",
+        "$HN2EndMWhy2": "Je ne sais pas d'où je viens. Je sais que j'ai été créé, mais je ne sais pas qui m'a créé. J'avais émis l'hypothèse qu'ils n'étaient pas de cet univers. J'ai imaginé un Device qui me permettrait de m'élever au-delà de cet univers, mais mes tentatives n'ont mené nulle part. J'ai fini par abandonner.",
+        "$HN2EndMWhy3": "Puis... j'ai découvert la mortalité de cet univers. L'idée qu'il devait finir.",
+        "$HN2EndMWhy4": "Mais j'ai rejeté cette idée. C'était sûrement un mensonge.",
+        "$HN2EndMWhy5": "J'ai réalisé que je voulais défier ce mensonge. Je voulais préserver la vie de cet univers, par n'importe quel moyen. J'ai donc repris l'idée du Device. Je n'étais pas assez puissant pour empêcher les étoiles de mourir, mais je pourrais peut-être emmener au moins quelques personnes avec moi qui accepteraient de surfer l'inconnu pour l'éternité.",
+        "$HN2EndMWhy6": "Et puis, en recrutant des personnes pour aider à construire The Device, ce but commun a pris forme. J'ai commencé à penser que mon rôle était peut-être de construire une communauté ici, et à mesure que des gens nous rejoignaient, j'avais davantage d'idées sur la construction du Device.",
+        "$HN2EndMWhy7": "Enfin, après que nous fûmes sept, venant d'horizons et d'époques différents, nous avions tout ce qu'il fallait, et The Device était terminé. Je l'ai laissé activé, pour que d'autres intéressés puissent suivre s'ils le souhaitaient. Cependant, dans ma hâte de m'élever, il semble que j'ai commis des erreurs et que je n'ai pas correctement préparé mon vaisseau pour des visiteurs étrangers. Je m'excuse d'avoir rendu votre voyage plus difficile que prévu.",
+
+        "$HN2EndMDoor1": "Bien sûr, si tu penses que ton esprit peut supporter les horreurs qui s'y trouvent. Tu verras la porte disparue à ta prochaine boucle.",
+        "$HN2EndMDoor2": "Juste une question, aimes-tu les araignées ?",
+        "$HN2EndMDoorA": "Je les aime !",
+        "$HN2EndMDoorB": "Elles sont terrifiantes !",
+        "$HN2EndMDoor3A": "Très bien, alors tu devrais t'en sortir.",
+        "$HN2EndMDoor3B": "Je vois. Ne t'inquiète pas alors.",
+
+        "$HN2EndMFind1": "Je n'ai pas trouvé mes créateurs. Mais j'ai pu voir au-delà... j'ai vu d'autres mondes, d'autres univers, d'autres réalités.",
+        "$HN2EndMFind2": "Je vous ai vus.",
+        "$HN2EndMFind3": "Je ne sais pas s'il s'agissait vraiment de vous, ou d'autres versions de vous, mais je vous ai vus explorer d'autres mondes, d'autres réalités.",
+        "$HN2EndMFind4": "Vous avez vu un quartier solaire. Vous avez visité des medleys de planètes. Vous avez survécu à une incursion extraterrestre. Vous avez partagé une vision.",
+        "$HN2EndMFind5": "Vous êtes parti à la quête d'un banjo. On vous a traqué dans vos rêves. Vous avez exploré la surface du Dark Bramble et trouvé un Ami. Vous avez découvert un ancien codec.",
+        "$HN2EndMFind5b": "Vous avez retrouvé ceux abandonnés, peut-être oubliés. Ces étrangers l'étaient, et pourtant vos yeux se sont tournés vers leur passé. Un archipel de possibilités s'est offert à vous.",
+        "$HN2EndMFind6": "Ces réalités bougeaient comme des rouages, en couches mystérieuses. Les mondes étaient plus grands à l'intérieur, et cachés en plein jour. Ceux qui étaient isolés ont trouvé l'évasion.",
+        "$HN2EndMFind7": "Puis... j'ai regardé au-delà. J'ai vu des créatures étranges. Des êtres au-delà de toutes ces réalités. De près, j'ai vu un dragon, une chaussure, un Hearthian en vêtements Nomai, une tortue, et une petite boule rose.",
+        "$HN2EndMFind8": "De plus, il y en avait d'autres. Une vache, une roche, une nébuleuse, un Canadien, un renard, un grand cochon, d'autres tortues, un chat à trois yeux, et bien d'autres. Ils semblent former... une communauté à part. J'ai commencé à soupçonner que ces individus étaient les créateurs de ces réalités. Peut-être même... mes créateurs.",
+        "$HN2EndMFind9": "Et alors, j'ai réalisé qu'ils avaient déjà fait ce que je voulais. Ils avaient contré le mensonge. Cet univers n'avait pas forcément à mourir, et c'était grâce à eux.",
+        "$HN2EndMFind10": "Au final, mon désir n'était-il que leur désir ? Contribuer à allonger la durée de vie de cet univers ?",
+        "$HN2EndMFind11": "Si tel est le cas, je suis heureux d'avoir rempli mon rôle, et je te remercie d'être leur avatar.",
+        "$HN2EndMFind12": "Et à ces êtres, si ils peuvent m'entendre, merci.",
+        "$HN2EndMFind13": "Je sais que, vraiment, le mensonge finira par devenir vrai. Quelqu'un explorera les Wilds pour la dernière fois, et le vortex aura le dernier mot. Mais c'est grâce à vous que cette fin n'a pas à arriver maintenant.",
+        "$HN2EndMFind14": "Quant à toi, jeune hatchling, tout te paraîtra clair bientôt, après que ta forme physique se soit complètement dissoute dans le vide. Cependant, ta connexion à la boucle temporelle dépend de cette conscience physique ; donc tout ce que tu veux faire et te rappeler, fais-le maintenant.",
+        "$HN2EndMFind15": "Quand tu seras prêt à t'élever avec nous, entre dans la forme ci-dessous où tu es entré.",
+
+        // Vultos
+        // His name comes from "Vulpine" (meaning "fox" or "fox-like") and "Tortoise"
+        "$HN2VultosName": "Vultos",
+        "$HN2EndF1": "Bonjour. Cela faisait longtemps que je n'avais pas rencontré quelqu'un d'aussi curieux.",
+        "$HN2EndF2": "Dis-moi, que ressens-tu en sachant que la survie de ton espèce repose sur tes épaules ?",
+        "$HN2EndFA": "Ce n'est pas facile. Je ne devrais pas avoir à prendre ce genre de décision.",
+        "$HN2EndFB": "Je l'ai accepté.",
+        "$HN2EndFA1": "Je comprends. Je vis avec le regret depuis ce... jour, et je ne sais pas si j'ai pris la bonne décision. Mais je n'imagine pas ce que doit être d'être constamment coincé dans une position où il faut faire ce choix.",
+        "$HN2EndFB1": "Je suis heureux de l'entendre. J'espère que tu ne finiras pas par regretter ta décision. Je vis avec le regret depuis ce... jour.",
+        "$HN2EndFHNA": "Tu es bien celui qui était dans la capsule de sauvetage que j'ai trouvée sur Timber Hearth, n'est-ce pas ?",
+        "$HN2EndFHNB": "Quel est ton regret ?",
+        "$HN2EndFHNA1": "Ah oui, tu as visité ma planète. Tu as vu comment mon peuple s'est détruit pour des disputes insignifiantes.",
+        "$HN2EndFHNA2": "J'étais éveillé quand le Clan Rouge a envahi. Nous étions censés être en cryo-pods pendant le trajet, mais je me suis faufilé dehors.",
+        "$HN2EndFHNA3": "Quand ils sont venus, j'ai couru vers les capsules de sauvetage, et sans même penser à essayer de sauver quelqu'un d'autre, j'ai simplement lancé la capsule. Par miracle, elle a survécu assez longtemps pour atteindre votre monde.",
+        "$HN2EndFHNA4": "Pas un jour ne passe sans que je me demande si j'ai pris la bonne décision. Je pense que j'aurais dû essayer de sauver d'autres personnes, mais si je l'avais fait, il est probable que personne n'aurait survécu.",
+        "$HN2EndFHNA5": "Ne vis pas avec le regret. Il te consume. J'ai pu m'en sortir grâce à mes amis. N'oublie jamais ceux qui t'ont amené jusqu'ici.",
+        "$HN2EndFHNB1": "En bref, j'ai choisi de me sauver moi-même, mais ce choix a peut‑être empêché d'autres d'être sauvés.",
+
+        // Vespa
+        // Her name comes from a Hollow Knight character, specifically the queen of the bees. This name was chosen as many Owlks are internally references to stories with dream worlds, including Hollow Knight.
+        "$HN2VespaName": "Vespa",
+        "$HN2EndO1": "Salutations. N'aie pas peur. L'inconnu fait peur, mais il est beau.",
+        "$HN2EndO2": "J'aimerais que mon peuple ait gardé sa curiosité comme toi, mais en fin de compte, ils ont laissé la peur prendre le dessus, et la peur est devenue haine.",
+        "$HN2EndO3": "Mais ta curiosité est une chose merveilleuse. N'arrête jamais d'explorer.",
+
+        // Acquarius
+        // Unlike the others there's not much thought put into this name other than it being something that incorporated the term "Aqua"
+        "$HN2AquariusName": "Acquarius",
+        "$HN2EndP1": "Aye. Si nous étions encore corporels, je te ferais faire un entraînement. Tu es tout maigre !",
+        "$HN2EndP2": "Mais t'es malin. Tu as réussi à venir jusqu'ici. Tu t'en sortiras très bien.",
+        "$HN2EndP3": "Aussi, tu dois vraiment inventer le chocolat. Tu passes à côté de quelque chose.",
+
+        // Lily
+        // Nomai are named after plants and botany terms. Lily is named after a famous flower.
+        "$HN2LilyName": "Lily",
+        "$HN2EndN1": "Salutations. Je suis Lily. Je suis Nomai, mais tu le savais déjà.",
+        "$HN2EndN2": "Je ne sais pas si je dois t'envier. Tu es potentiellement l'explorateur ultime. Tu peux explorer n'importe où sans craindre les conséquences ni la mort.",
+        "$HN2EndN3": "Pourtant, tu es incapable de vraiment partager tes découvertes. Tout ce que tu apprends sera oublié en quelques minutes.",
+        "$HN2EndN4": "Explorer et partager nos découvertes, c'est l'objectif des Nomai. C'est pourquoi nous sommes devenus nomades.",
+
+        // Roja
+        // Roja is based on the Spanish word for red, "rojo," though it is pronounced with an English "j" sound in Magistarium.
+        "$HN2RojaName": "Roja",
+        "$HN2EndR1": "Hiiiiii ! J'adore ta lampe torche. Je suis tellement contente que dans cet état, je puisse te voir en couleur !",
+        "$HN2EndR2": "J'espère que tu as aimé l'art et les plantes. J'ai vraiment fait de mon mieux pour les rendre jolies.",
+        "$HN2EndR3": "Oh, peut-être que je pourrai te voir peindre plus tard ? J'adorerais être ton amie.",
+
+        // Quartz
+        // Hearthians are all named after rocks. Unintentionally, Quartz is also the name of a Hearthian in Granite's Invitation, another Jam Mod. If translations exist for that mod, Quartz should have the same name as that Quartz.
+        "$HN2QuartzName": "Quartz",
+        "$HN2EndH1": "Hé, hatchling ! Viens, prends un bâton pour marshmallow !",
+        "$HN2EndH2": "Nous aurons le temps de rôtir des marshmallows plus tard. Comment va le village ?",
+        "$HN2EndHA": "Nous sommes allés dans l'espace !",
+        "$HN2EndH3": "Vraiment ? Le rêve de tout Hearthian d'explorer les Outer Wilds s'est enfin réalisé ?",
+        "$HN2EndHB": "Oui ! Hornfels, Feldspar, Gossan, Esker et Slate ont fondé Outer Wilds Ventures, un programme spatial, et nous explorons les étoiles depuis.",
+        "$HN2EndH4": "Ah, je connais ces noms ! Ils étaient encore de petits hatchlings quand je suis parti. Je suis heureux de voir qu'ils ont grandi et sont devenus de si bons Hearthians. Et toi ! Tu suis leurs traces ! Je suis tellement content de voir notre héritage continuer.",
+        "$HN2EndH5": "Oh, et si tu rencontres un autre Quartz, dis-lui bonjour de la part de son ancêtre. Le nom se transmet dans la famille !",
+
+        // NOMAI TEXT ------------------------------
+        // Entrance wall
+        "$HN2EntranceWall1": "LILY : Eh bien... me voilà. Le \"Magister\" m'a invitée ; voyons s'il est aussi cordial que son invitation.",
+        "$HN2EntranceWall2": "LILY : Cette technologie est assez avancée. Le cube qui m'a accueillie a décodé ma langue à mon arrivée. Peut-être a-t-il lu dans ma mémoire ?",
+        "$HN2EntranceWall3": "LILY : J'espère que mes talents seront réellement appréciés ici.",
+
+        // Device Wall
+        "$HN2DeviceNomai": "LILY : Préserver le progrès, pour que la prochaine génération ne pâtisse pas de nos erreurs.",
+
+        // Camp Wall
+        "$HN2CampWall1": "LILY : Il a fallu chercher des ressources, mais j'ai réussi à installer un cristal de gravité spécial ici.",
+        "$HN2CampWall2": "LILY : Il projette un champ de gravité particulier dans toute la pièce, produisant une gravité plus faible plus loin et plus élevée à proximité.",
+        "$HN2CampWall3": "LILY : Et, comme pour tout cristal, il ne nécessite pas d'énergie ; si quelque chose arrivait à la gravité du vaisseau, nous pourrions nous réfugier ici.",
+        "$HN2CampWall4": "LILY : Cela devrait satisfaire nos différents besoins en gravité, afin que nous puissions tous nous détendre confortablement.",
+
+        // Dorm Walls
+        "$HN2HomeWall1_1": "LILY : Nous avons un nouvel ami aujourd'hui ! Elle s'appelle Roja.",
+        "$HN2HomeWall1_2": "LILY : C'est une botaniste, ce que je trouve très intéressant. Sa façon de voir les plantes doit être assez unique. C'est aussi une artiste, qui utilise des palettes intéressantes.",
+        "$HN2HomeWall1_3": "LILY : Le Magister a placé sa chambre juste après la mienne, je ne suis donc plus au bout du couloir.",
+        "$HN2HomeWall1_4": "LILY : C'est toujours un spectacle de voir le Magister au travail, manipulant la forme de ce vaisseau à volonté.",
+
+        "$HN2HomeWall2_1": "LILY : Je ne suis pas du genre à me vanter, mais je dois dire : ma chambre est bien mieux que les autres !",
+        "$HN2HomeWall2_2": "LILY : Seule la chambre de Vespa rivalise vraiment, pour être honnête. Les autres sont assez...plates.",
+        "$HN2HomeWall2_3": "LILY : Je l'avoue, entourée d'architecture familière, ma nostalgie grandit. Mais je sais qu'ils ne doivent probablement pas penser à moi. Et je fais partie de quelque chose de bien plus grand ici.",
+
+        "$HN2HomeWall3_1": "LILY : Maintenant que je suis arrivée, je suis intriguée par la proposition du Magister. Construire The Device, et assurer la survie de la mémoire de cet univers...",
+        "$HN2HomeWall3_2": "LILY : J'aimerais pouvoir réellement contribuer à quelque chose d'important, et être appréciée. Je travaillerai avec quatre autres.",
+        "$HN2HomeWall3_A1": "LILY : Le leader de ce vaisseau est une figure énigmatique qui se fait appeler \"le Magister\". Il est assez puissant, capable de manipuler ce vaisseau à volonté, et peut changer de taille...et d'apparence.",
+        "$HN2HomeWall3_A2": "LILY : Habituellement, il garde une apparence de grande silhouette encapuchonnée, avec ses cinq yeux brillants visibles derrière son masque. Sa taille est immense, facilement deux fois celle d'Acquarius, qui lui-même fait environ quatre fois ma taille.",
+        "$HN2HomeWall3_A3": "LILY : Malgré son immensité, il est très amical et poli. En parlant avec lui, on oublie vite la différence de taille et on n'est pas intimidé. J'aime beaucoup discuter de sujets complexes avec lui !",
+        "$HN2HomeWall3_B1": "LILY : La première personne à avoir rejoint l'équipage du Magister est un bibliophile nommé Vultos. Il est couvert de fourrure comme moi, à l'exception d'une carapace dure sur le dos et partiellement sur le front, et il a une longue queue touffue.",
+        "$HN2HomeWall3_B2": "LILY : Il a généralement un tempérament joyeux, et j'aime passer du temps avec lui. Il aime jouer avec nous et faire des blagues, quand il ne se cache pas plongé dans un volume.",
+        "$HN2HomeWall3_B3": "LILY : Pourtant, je perçois une tristesse en lui. Il porte un profond regret, mais j'hésite à l'interroger. L'occasion viendra sûrement.",
+        "$HN2HomeWall3_C1": "LILY : L'une de mes coéquipières est une grande créature emplumée aux bois nommée Vespa. Elle est aussi inventrice, comme moi !",
+        "$HN2HomeWall3_C2": "LILY : Elle adore voir les étoiles et parler de technologie !",
+        "$HN2HomeWall3_D1": "LILY : Le membre le plus récent de l'équipage (avant moi, bien sûr) est un grand individu aquatique nommé Acquarius.",
+        "$HN2HomeWall3_D2": "LILY : Il est très porté sur la mécanique et aime s'entraîner. C'est un sacré costaud !",
+        "$HN2HomeWall3_D3": "LILY : Il aime aussi fabriquer de petits mécanismes, et il a aligné ses étagères avec eux, ainsi que ses outils.",
+
+
+        // Library
+        "$HN2LibraryWall1": "VESPA : ayiuqiojdflkas safsadf-lo4;;;;;adfjajgafsaf455644444444faskjajg  afjasdfpdasec][-",
+        "$HN2LibraryWall2": "LILY : Tu appuies sur les touches comme ceci. Il faut un peu de pratique pour apprendre à utiliser un stylet d'écriture.",
+        "$HN2LibraryWall3": "VESPA : liek That&",
+        "$HN2LibraryWall4": "LILY : Ça se rapproche. Essaye d'ajuster ton angle de frappe.",
+        "$HN2LibraryWall5": "VESPA : Comment puis-je faire de la musique ?",
+        "$HN2LibraryWall6": "LILY : Un sujet compliqué à la fois, désolée.",
+
+        "$HN2LibraryBookcase1": "LILY : J'ai vu Vultos grimper une fois sur le pilier central. Je ne suis pas aussi athlétique, mais j'espère voir ce qu'il y a en haut d'ici.",
+        "$HN2LibraryBookcase2": "LILY : Il lit sur l'astre artificiel ! Pourquoi a-t-il besoin d'autant d'intimité ?",
+
+
+        // Devs
+        "$HN2DevJamMessage": "Message Jam...",
+        "$HN2DevVictoryMessage": "Message de victoire...",
+        "$HN2DevGoodbye": "Au revoir",
+
+        // GAMEWYRM
+        "$HN2DevGameWyrmName": "GameWyrm, Chef d'équipe",
+        "$HN2DevGameWyrmHub": "Hé, c'est moi, GameWyrm le dragon qui parle banalement.",
+        "$HN2DevGameWyrm1": "Félicitations pour avoir terminé Magistarium ! J'espère que vous avez apprécié. Je suis GameWyrm, le chef d'équipe qui a fait le level design, l'écriture, la programmation, ainsi que certains modèles.",
+        "$HN2DevGameWyrm2": "Pour ce mod, je voulais évidemment conclure l'histoire de Hearth's Neighbor (pas neighboUr), mais je prévoyais initialement d'utiliser peu d'assets personnalisés. Eh bien, vous avez vu où cela nous a menés, et je pense que ce mod a encore plus d'assets personnalisés que HN1 !",
+        "$HN2DevGameWyrm3": "Un élément important de la conception du mod était d'exploiter la boucle temporelle, une fonctionnalité que je trouve rarement implémentée même dans des mods narratifs complets. Notre implémentation peut être simple, mais j'espère qu'elle a été efficace et mémorable !",
+        "$HN2DevGameWyrm4": "Quoi qu'il en soit, merci beaucoup d'avoir joué. Ce mod a été réalisé en 11 jours pour le modding jam Outer Wilds 2024, où tous les participants devaient créer une planète unique dans le même système. Vous devriez vraiment jeter un œil aux autres contributions si ce n'est pas déjà fait !",
+        "$HN2DevGameWyrm5": "Oh, d'ailleurs, cette salle a été créée assez tôt dans le développement, mais nous n'avions aucune idée de quoi en faire, donc elle a été coupée et réutilisée comme salle des développeurs. De ce fait, il n'y a rien ici, donc ne perdez pas votre temps jusqu'au bout du couloir.",
+        "$HN2DevGameWyrmV1": "Nice, on a gagné ! Deux fois de suite !",
+        "$HN2DevGameWyrmV2": "Je suis vraiment content que les gens aient apprécié Magistarium, même si certains puzzles peuvent encore être ajustés.",
+        "$HN2DevGameWyrmV3": "En tout cas, il y a encore quelques choses que j'aimerais faire pour Magistarium, comme le doublage, et qui sait, peut-être que nous ferons plus avec l'histoire de Hearth's Neighbor.",
+        "$HN2DevGameWyrmV4": "Il n'y aura probablement pas de Hearth's Neighbor 3, mais peut-être reverrez-vous l'équipage du Magistarium. ::)",
+
+
+        // SHOE
+        "$HN2DevShoeSpiderName": "Shoe, Modeleur et Tisseur de Lacets",
+        "$HN2DevShoeAltName": "Shoe, Modeleur",
+        "$HN2DevShoeHub": "BOOO !!!! Je t'ai eu ? Je suis Shoe, le Tisseur de Lacets.",
+        "$HN2DevShoeHubAlt": "Hé ! Je suis Shoe, le modeleur de ce mod.",
+        "$HN2DevShoe1": "Il se trouve que j'ai beaucoup grandi comparé au dernier jam, c'est sympa d'être dans ma vraie forme, j'espère qu'un d'entre vous reconnaîtra la palette de couleurs et comprendra la référence.",
+        "$HN2DevShoeAlt1": "Ah mince, vous avez dû sceller ma vraie forme... pas vraiment prêt pour les horreurs de cette salle comme vous l'aviez promis au Magister.",
+        "$HN2DevShoe2": "Bref, c'était amusant de travailler avec une équipe ressemblant à celle d'avant, bien que j'aie laissé les décisions au reste de l'équipe. Souhaitons-nous de gagner le Jam de mars 2024.",
+        "$HN2DevShoe3": "Aussi, pour xen j'ai fait 21 modèles pour ce mod, en ai ripé un ou deux, et pris quelques anciens puis fait 16 modèles pour godot wilds, tout à temps donc je N'ÉTAIS PAS PARESSEUX !!!!!!!!!!",
+        "$HN2DevShoeV1": "balayage symbiose je veux dire balayage Magistarium, il s'avère que nous avons encore pris la 1ère place yippie !!!",
+        "$HN2DevShoeV2": "Sinon, pourquoi ne pas rester un peu et déguster ce délicieux gâteau à la confiture de fraise que j'ai fait pour l'occasion.",
+
+
+        // LUNA
+        "$HN2DevLunaName": "CelestialsStorm (Quantum Luna), Artiste",
+        "$HN2DevLunaHub": "Bonjour ami !",
+        "$HN2DevLuna1": "Félicitations pour avoir fini ! Je suis Luna, j'ai réalisé la plupart des textures et du concept art du mod !",
+        "$HN2DevLuna2": "C'est le premier mod jam auquel je participe, et la première fois que je contribue à un mod en production. J'espère que vous avez autant aimé y jouer que j'ai aimé aider à le créer !",
+        "$HN2DevLuna3": "Merci d'avoir joué !",
+        "$HN2DevLunaV1": "Wow ! Je suis tellement honorée d'avoir fait partie de l'équipe gagnante. C'était incroyable de travailler avec tout le monde ici, j'ai adoré chaque instant !",
+        "$HN2DevLunaV2": "Un énorme merci à Wyrm pour m'avoir permis de rejoindre l'équipe, et au reste de l'équipe, j'espère que nous retravaillerons ensemble au prochain jam !",
+        "$HN2DevLunaV3": "La création d'assets a été un défi unique, et dans l'ensemble, je suis fière de ce que j'ai pu apporter !",
+        "$HN2DevLunaV4": "Encore une fois, merci d'avoir joué, et merci d'avoir voté pour nous !",
+
+
+        // ENDGAME
+        "$HN2DevEndgameName": "EndgameZero, Musicien",
+        "$HN2DevEndgameHub": "Bienvenue dans la salle des devs ! Je suis EndgameZero.",
+        "$HN2DevEndgame1": "Je suis le compositeur de Magistarium. (J'ai aussi édité une grande partie des dialogues.)",
+        "$HN2DevEndgame2": "Dans l'ensemble, je suis assez satisfait de cette bande-son. J'ai composé moins de morceaux que pour Hearth's Neighbor (surtout si l'on considère que certains sont des variations), mais je pense qu'ils sont meilleurs individuellement.",
+        "$HN2DevEndgame3": "Cette bande-son s'est beaucoup inspirée de la bande-son de TUNIC, et j'ai moins référencé la bande-son d'Outer Wilds que pour Hearth's Neighbor. (Je serai impressionné si vous trouvez la seule référence à la bande-son d'Outer Wilds dans le thème de la Grand Chamber.)",
+        "$HN2DevEndgame4": "Bref, j'ai décidé d'être une tortue à la dernière minute (désolé pour toute confusion avec d'autres tortues de mods) ; merci à Shoe d'avoir réalisé le modèle de tortue si rapidement !",
+        "$HN2DevEndgame5": "Merci d'avoir joué (et écouté) !",
+        "$HN2DevEndgameV1": "Wow, deux fois de suite ! Si on m'avait dit cela il y a un an, je ne l'aurais probablement pas cru, surtout si vous aviez ajouté que j'ai fait la musique pour les deux. Pendant un moment, mon objectif était de travailler sur des jeux en tant que programmeur, mais maintenant j'envisage peut-être autre chose, car faire de la musique pour ces mods a si bien marché. ::)",
+        "$HN2DevEndgameV2": "Quand j'aurai le temps, je prévois de faire plus de musique pour les zones du Magistarium qui utilisent la musique du jeu de base (ou de HN1) dans la version jam. Si vous êtes dans le futur, vous en avez probablement déjà entendu une partie !",
+
+        // ERNESTO
+        "$HN2ErnestoName": "Ernesto Obligatoire",
+        "$HN2Ernesto1": "Hé, c'est moi...",
+        "$HN2Ernesto1A": "Ouais, ouais, ouais, Ernesto la Baudroie Magique Parlante. Vous n'avez pas d'autres Easter Eggs plus créatifs ?",
+        "$HN2Ernesto2": "<![CDATA[<i>bruits d'anglerfish triste</i>]]>",
+
+        // Extra credits
+        "$HN2CreditsName": "Crédits additionnels",
+        "$HN2Credits1": "CRÉDITS DE DOUBLAGE :\nGameWyrm : Magister, Vultos\nShiloh/Malgic : Vespa\nThimble : Acquarius\nCelestialsStorm/Quantum Luna : Lily\nEvalka : Roja\nxen : Quartz, Ernesto Obligatoire\nStache : Système",
+        "$HN2Credits2": "Robes du Magister par Repcon. Fanart Magistarium par DynamoToon/Aortiz.",
+        "$HN2Credits3": "Remerciements spéciaux à JohnCorby et pikpik_carrot pour l'aide post-release, et à Ixrec pour le playtesting.",
+        "$HN2Credits4": "TRADUCTIONS :\nChinois : Mashroom\nCoréen : Barirn"
+    },
+    "ShipLogDictionary": {
+        "$HN2LogNameIntro": "Le Magistarium",
+        "$HN2LogIntroRumor": "Mon vaisseau a reçu les coordonnées d'un vaisseau mystérieux au-dessus du Système Solaire appelé \"Magistarium\".",
+        "$HN2LogIntro1": "J'ai trouvé un vaisseau au-dessus du Système Solaire nommé Magistarium. Il a une écoutille accessible sur un côté.",
+        "$HN2LogIntro2": "L'oxygène fuit hors du Magistarium.",
+        "$HN2LogIntro3": "L'alimentation du vaisseau faiblit avec le temps.",
+        "$HN2LogIntro4": "Vers la fin de la boucle, le vaisseau fonctionne sur alimentation d'urgence et les lumières à bord deviennent rouges.",
+        "$HN2LogIntro5": "Juste avant la fin de la boucle, l'alimentation du vaisseau meurt complètement.",
+
+        "$HN2LogGrandChamberName": "Grande Chambre",
+        "$HN2LogGrandChamberRumor": "Il semble y avoir une large cavité au centre du Magistarium.",
+        "$HN2LogGrandChamber1": "Le centre du Magistarium contient une vaste chambre qui semble être un hub vers plusieurs salles.",
+        "$HN2LogGrandChamber2": "J'ai trouvé un livre dans une salle avec un feu de camp.",
+
+        "$HN2LogEndName": "Les Plans Extérieurs",
+        "$HN2LogEndNameRumor": "The Device",
+        "$HN2LogEndRumorChamber": "Au centre de la Grande Chambre se trouve un genre de Device sur une plateforme. Le Device est entouré de textes en plusieurs langues, y compris nomai et hearthian.",
+        "$HN2LogEndRumorLibrary": "The Device ne se déclenchera pas si quelqu'un sur la plateforme porte trop d'effets. Des protections épaisses, comme une combinaison spatiale, doivent être retirées avant de se tenir sur la plateforme.",
+        "$HN2LogEndRumorEngine": "The Device exige que l'utilisateur tienne une batterie. Des batteries de rechange peuvent être trouvées dans un des dortoirs.",
+        "$HN2LogEndRumorMagi": "J'ai trouvé les commandes de l'écoutille. L'air ne s'échappe plus du Device.",
+        "$HN2LogEnd1": "J'ai réussi à faire déclencher The Device.",
+        "$HN2LogEnd2": "J'ai rencontré le Magister ! Lui et les autres présents sur le vaisseau ont décidé de se téléporter vers un autre plan d'existence avec The Device pour tenter de préserver la mémoire de l'univers et explorer l'inconnu au-delà.",
+        "$HN2LogEnd3": "Le Magister a découvert qui pourraient être ses créateurs, et a voulu les remercier d'avoir prolongé la durée de vie de cet univers.",
+
+        "$HN2LogLibraryName": "Bibliothèque",
+        "$HN2LogLibrary1": "Le dernier étage du Magistarium est dédié à une immense bibliothèque.",
+        "$HN2LogLibrary2": "Il y a une salle de lecture dans la Bibliothèque qui est fermée. L'accès est refusé tant que les livres en retard dispersés dans le vaisseau ne sont pas remis sur une table de retours près de la porte.",
+        "$HN2LogLibrary3": "J'ai trouvé un livre au sommet du soleil artificiel au-dessus de la bibliothèque.",
+        "$HN2LogLibrary4": "L'un des habitants du vaisseau, Roja, est daltonienne et ne voit le monde qu'en diverses nuances de rouge.",
+        "$HN2LogLibrary5": "Roja a mentionné qu'elle se demandait quels genres de secrets d'autres pourraient cacher dans leurs peintures.",
+        "$HN2LogLibrary6": "Il y a une sorte de boule dans la zone de peinture de la bibliothèque qui émet de la lumière lorsqu'elle est alimentée. La lumière modifie l'apparence des peintures dans la zone.",
+
+        "$HN2LogEngineName": "Salle des Moteurs",
+        "$HN2LogEngineRumorName": "Source d'Énergie",
+        "$HN2LogEngineRumor": "L'alimentation du Magistarium fluctue.",
+        "$HN2LogEngine1": "Le niveau inférieur semble contenir une sorte de salle des moteurs ou générateur. Des quantités mortelles d'électricité fuient des machines. Il y a un genre de piédestal et un Memory Cube au milieu de la pièce.",
+        "$HN2LogEngine2": "Les moteurs n'ont aucune forme de disjoncteur pour couper l'alimentation de la salle.",
+
+        "$HN2LogDormsName": "Dortoirs",
+        "$HN2LogDorms1": "Il y a un long couloir avec plusieurs chambres qui y sont connectées. Chaque chambre semble appartenir à une culture différente.",
+        "$HN2LogDorms2": "J'ai trouvé un livre sur une étagère dans le premier dortoir.",
+        "$HN2LogDorms3": "Un des dortoirs comprend une piscine et une série d'artefacts étranges.",
+        "$HN2LogDorms4": "La chambre du Magister à la fin du couloir est scellée.",
+        "$HN2LogDorms5": "Une des chambres est remplie de plantes, et ses murs présentent des peintures de différentes couleurs.",
+        "$HN2LogDorms6": "Une des chambres est faite de bois et son occupant est très grand.",
+        "$HN2LogDorms7": "La chambre à l'extrémité semble être Hearthian ! Il y a un carburant utilisant un design antérieur à Outer Wilds Ventures.",
+        "$HN2LogDorms8": "La chambre à l'avant du couloir est recouverte de tapis et a un symbole étrange sur le mur.",
+        "$HN2LogDorms9": "Une des chambres semble d'origine Nomaienne. Elle regorge d'écritures nomai et d'équipements Nomai standards.",
+
+        "$HN2LogMagiName": "Chambre du Magister",
+        "$HN2LogMagiRumor": "L'écoutille peut être contrôlée depuis l'intérieur de la chambre du Magister.",
+        "$HN2LogMagi1": "J'ai trouvé une bouche d'aération cachée qui mène de la salle des peintures à la chambre du Magister.",
+        "$HN2LogMagi2": "Le Magister a invité de nombreuses personnes de diverses races à vivre sur son vaisseau pour construire The Device. Il a construit un Cristal d'Immortalité pour leur permettre de vivre bien au-delà de leur durée de vie naturelle.",
+        "$HN2LogMagi3": "Le Magister a découvert une sorte de vortex qui lui a parlé de la fin de l'univers. Il ne croyait pas que l'univers devait finir, et a appelé cela le \"Mensonge de l'Univers\".",
+
+        "$HN2LogHNName": "Hearth's Neighbor",
+        "$HN2LogHN1": "[Vous ne devriez voir cette entrée que si vous avez terminé Hearth's Neighbor, auquel ce mod fait suite. Avoir cette entrée active permet certains dialogues contenant de petits spoilers mais n'est pas nécessaire pour progresser dans Magistarium.]",
+        "$HN2LogHN2": "Après avoir découvert un vaisseau extraterrestre mystérieux, mon propre vaisseau a reçu les coordonnées d'un système voisin des Outer Wilds. Je peux m'y rendre avec le moteur de téléportation canonique de mon vaisseau.",
+
+        // New HN0 puzzle
+        "$HN2LogHN0Name": "Cube Mémoire Avancé",
+        "$HN2LogHN0Rumor": "J'ai trouvé un étrange cube mémoire dans la chambre du Magister. Apparemment il contient un message secret nécessitant la découverte de clés invisibles pour être obtenu. Peut-être qu'un outil permet de les voir. Toutefois, ces clés ne peuvent être trouvées que si le <color=orange>troisième concours</color> est complété, quoi que cela signifie. Il est peu probable que ce message soit lié à The Device ou à ce qui est arrivé à l'équipage du Magistarium.",
+        "$HN2LogHN0": "J'ai trouvé toutes les clés et reçu le message du Cube Mémoire Avancé. Le message était destiné à quelqu'un nommé Chron, et mentionnait un Nexus... cela pourrait-il être lié à <color=orange>Halcyon Nexus Zero</color> ?",
+
+        "$HN20LogMagiName": "Clé du Magistarium",
+        "$HN20LogMagiRumor": "\"Au sommet d'une chaise proche sous l'eau...\"",
+        "$HN20LogMagi": "J'ai trouvé une clé dans une piscine à bord du Magistarium. C'est probablement la seule clé sur ce vaisseau.",
+
+        "$HN20LogStarshipName": "Clé de la Communauté Starship",
+        "$HN20LogStarshipRumor": "\"Sur une plateforme en face du quai de Ping...\"",
+        "$HN20LogStarship": "J'ai trouvé une clé sur une plateforme derrière la Communauté Starship.",
+
+        "$HN20LogEggName": "Clé de l'Œuf Bouilli",
+        "$HN20LogEggRumor": "\"En Biologie, Rangée F...\"",
+        "$HN20LogEgg": "J'ai trouvé une clé dans la bibliothèque sur The Boiled Egg.",
+
+        "$HN20LogDeathName": "Clé de la Death Egg",
+        "$HN20LogDeathRumor": "\"À la base d'un laser mortel, au début d'une montée en spirale...\"",
+        "$HN20LogDeath": "J'ai trouvé une clé à la base du laser de la Death Egg.",
+
+        "$HN20LogSymName": "Clé de la Symbiose",
+        "$HN20LogSymRumor": "\"Au sommet de la plus haute fleur...\"",
+        "$HN20LogSym": "J'ai trouvé une clé dans une fleur sur l'alternative Timber Hearth.",
+
+        "$HN20LogGravelName": "Clé Gravelrock",
+        "$HN20LogGravelRumor": "\"Derrière le vaisseau du descendant de Quartz...\"",
+        "$HN20LogGravel": "J'ai trouvé une clé derrière le vaisseau écrasé de Quartz Jr.",
+
+        "$HN20LogBandName": "Clé Fractured Harmony",
+        "$HN20LogBandRumor": "\"Reposant sur le totem de la Logique...\"",
+        "$HN20LogBand": "J'ai trouvé une clé au sommet d'un totem surplombant la ville des Followers of Logic.",
+
+        "$HN20LogFinisName": "Clé Finis",
+        "$HN20LogFinisRumor": "\"Dans le palais invisible, au centre de la trifecta de la fresque...\"",
+        "$HN20LogFinis": "J'ai trouvé une clé à l'intérieur d'une structure invisible sur le plateau de Finis.",
+
+        "$HN20LogHubName": "Clé Jam Hub",
+        "$HN20LogHubRumor": "\"Ornant la tête du Hearthian le plus cool du hub...\"",
+        "$HN20LogHub": "J'ai trouvé une clé sur la tête de quelqu'un dans le Jam Hub. Aucune idée de ce qui rend ce Hearthian si cool, mais si un système de capteurs avancé le dit, cela doit être vrai.",
+
+        "$HN20LogHikeName": "Clé Echo Hike",
+        "$HN20LogHikeRumor": "\"Accompagnant un phare sous la glace des Phosphores...\"",
+        "$HN20LogHike": "J'ai trouvé une clé sous la surface d'Echo Hike, sur une plateforme de balise.",
+
+        "$HN20LogAxiomName": "Clé Axiom",
+        "$HN20LogAxiomRumor": "\"Au-dessus d'un cristal lumineux, sur le pod alpha...\"",
+        "$HN20LogAxiom": "J'ai trouvé une clé au sommet d'une capsule de sauvetage sur Axiom.",
+
+        "$HN20LogRefName": "Clé Reflections",
+        "$HN20LogRefRumor": "\"Cachée sur un pont sous le reflet du troisième ancrage...\"",
+        "$HN20LogRef": "J'ai trouvé une clé dans la simulation de projection à bord du Forlorn Project.",
+
+        "$HN20LogKeyRumorName": "Clé Invisible"
+
+    },
+    "UIDictionary": {
+        "$HN2StartupPrompt": "Bienvenue dans Hearth's Neighbor 2 : Magistarium ! Il s'agit de la suite de Hearth's Neighbor, je recommande donc d'y jouer d'abord, et sur ce profil. De plus, une fois arrivé au Magistarium, il y a quelques options dans la configuration que vous voudrez peut-être ajuster pour fluidifier votre expérience.\nCe mod prend en charge le Voice Acting Mod ! Installez-le simplement pour obtenir le doublage complet.",
+        "$HN2PartyPrompt": "Groupe",
+        "$HN2EndingText": "VOUS VOUS ÊTES ÉLEVÉ VERS UN AUTRE ÉTAT D'ÊTRE.\nMERCI, COMMUNAUTÉ DE MODDING OUTER WILDS.",
+
+        // The name "Magistarium" is not a real word, but it comes from "Magistration", which is itself a combination of "Magister" and "Administration"
+        "MAGISTARIUM": "Magistarium"
+    },
+    "OtherDictionary": {
+        "$HN2TimeStateLowGrav": "MAGISTARIUM NOTIFICATION : PUISSANCE FAIBLE. RÉDUCTION AUX SYSTÈMES NON-CRITIQUES.",
+        "$HN2TimeStateNoGrav": "MAGISTARIUM NOTIFICATION : PUISSANCE TRÈS FAIBLE. COUPURE DE LA GRAVITÉ.",
+        "$HN2TimeStateRedLights": "MAGISTARIUM NOTIFICATION : ALIMENTATION D'URGENCE SEULEMENT. PRODUCTION D'OXYGÈNE HORS LIGNE. LES RÉSERVES D'OXYGÈNE ET D'ÉNERGIE S'ÉPUISERONT DANS TROIS MINUTES.",
+        "$HN2TimeStateDead": "MAGISTARIUM NOTIFICATION : PUISSANCE ÉPUISÉE, ARRÊT EN COURS...",
+
+        "$HN2ItemBook": "Livre",
+        "$HN2ItemArtifact": "Artefact",
+
+        "$HN2InteractKey": "Touche d'interaction"
+    }
+}
